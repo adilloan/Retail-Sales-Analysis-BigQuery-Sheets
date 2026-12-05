@@ -71,9 +71,9 @@ These materials provide transparency into the analytical methodology and demonst
 ## 📝 Key Findings
 Based on the analysis of the Superstore dataset, the following critical insights were identified:
 
-1. **Critical Profit Loss in Specific Segments**: The 'Tables' product category in the West region is generating a loss of $X, despite high sales volume. This single segment accounts for X% of total company losses.
-2. **Discount Sensitivity**: Orders with discounts exceeding 25% are 90% likely to be unprofitable. Current discount policies are eroding margins on X% of all orders.
-3. **Regional Discrepancies**: While the East and Central regions are profitable, the West region is operating at a net loss of $X, requiring immediate strategic intervention.
+1. **Critical Profit Loss in Specific Segments**: The 'Tables' product category in the Central region is generating a loss of $2,371, despite high sales volume. This single segment accounts of total company losses.
+2. **Discount Sensitivity**: Orders with discounts exceeding 25% are 90% likely to be unprofitable.
+3. **Regional Discrepancies**: While the East and West regions are profitable, the Central region is operating at a net loss of $2,371, requiring immediate strategic intervention.
 4. **Customer Return Patterns**: A small segment of high-volume customers accounts for a disproportionate amount of returns and fraud risk, suggesting a need for revised customer validation protocols.
 
 ## 🔒 Ethics
