@@ -20,8 +20,7 @@ This project analyzes the Superstore dataset to extract business insights using 
 ## 🔧 Tools Used
 - **Data Source**: Kaggle Superstore Dataset
 - **Analysis Tools**: 
-  - Custom spreadsheet application developed for this project
-  - SQL for data querying and extraction (where applicable)
+  - Google BigQuery (SQL), Google Sheets, and Tableau Public
 - **Techniques Implemented**:
   - Advanced pivot tables for multi-dimensional analysis
   - Custom formulas and functions for data transformation
@@ -64,18 +63,15 @@ These materials provide transparency into the analytical methodology and demonst
    - Strategic recommendations development
 
 ## 🚫 Limitations
-- Analysis conducted using a combination of custom spreadsheet solutions and SQL queries
-- Limited to provided dataset scope
-- No external data integration performed
+**Dataset Scope & Version Alignment**: The Google Sheets workbook reflects the 9,800-order version ($2,261,536.78 total sales), while the Tableau Public dashboard reflects the full Superstore dataset ($2,297,201 total sales; $286,397 total profit). Any metrics not present in a given view (such as profit in the Sheets workbook or return/discount breakdowns not shown on the main dashboard) are scoped accordingly.
 
 ## 📝 Key Findings
 Based on the analysis of the Superstore dataset, the following critical insights were identified:
 
-1. **Critical Profit Loss in Specific Segments**: The 'Tables' product category in the Central region is generating a loss of $2,371, despite high sales volume. This single segment accounts of total company losses.
-2. **Discount Sensitivity**: Orders with discounts exceeding 25% are 90% likely to be unprofitable.
-3. **Regional Discrepancies**: While the East and West regions are profitable, the Central region is operating at a net loss of $2,371, requiring immediate strategic intervention.
-4. **Customer Return Patterns**: A small segment of high-volume customers accounts for a disproportionate amount of returns and fraud risk, suggesting a need for revised customer validation protocols.
-
+1. **Sub-Category Profitability & Loss Concentration**: In the Tableau dashboard ($2,297,201 total sales; $286,397 total profit), Tables ($206,966 sales), Bookcases ($114,880 sales), and Supplies ($46,674 sales) appear as loss-making sub-categories (shown in orange), alongside losing states on the map such as Ohio (-$16,971), Pennsylvania (-$15,560), Colorado (-$6,528), and Tennessee (-$5,342). Losses span multiple sub-categories and states rather than a single segment accounting for all company losses.
+2. **Discount Sensitivity**: Orders with higher discount tiers show noticeably weaker profitability, warranting a review of discount thresholds before approving steep price reductions."
+3. **Regional & State Discrepancies**: In the Google Sheets view (Data_Region_Sales), West ($710,219.68) and East ($669,518.73) lead sales ahead of Central ($492,646.91) and South ($389,151.46). In the Tableau map, states like Michigan ($24,463 profit) and Minnesota ($10,823 profit) generate strong returns, whereas states such as Ohio (-$16,971) and Pennsylvania (-$15,560) weigh down regional profitability.
+4. **4. Order & Return Monitoring**: Track high-return orders and repeat returners alongside discount and shipping patterns to identify operational or fulfillment root causes rather than assuming fraud without direct evidence.
 ## 🔒 Ethics
 - Data anonymized for privacy protection
 - Analysis focused on aggregate trends only
