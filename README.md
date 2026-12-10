@@ -112,6 +112,7 @@ Because the dataset scopes differ, figures from the two analyses should not be d
 - - **SQL Queries:** [View SQL Queries](SQL_Queries/)
 - **SQL Results:** [View Exported CSV Results](SQL_Results/)
 - **SQL Screenshots:** [View BigQuery Query Screenshots](SQL_Screenshots/)
+- **Data Quality Documentation:** [View Data Quality & Preparation](DATA_QUALITY_AND_PREPARATION.md)
 - **Google Sheets Analysis:** [View Spreadsheet](https://docs.google.com/spreadsheets/d/1ohl-Eik97ABSRJasKnJHryPgJSKj2PXQxG_PXI2QfYc/edit?usp=sharing)
 - **Tableau Public Dashboard:** [View Interactive Dashboard](https://public.tableau.com/views/SuperstoreExecutiveSalesProfitAnalysis_17935485770990/Dashboard1?:language=en-US&:display_count=n&:origin=viz_share_link)
   
