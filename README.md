@@ -6,9 +6,17 @@ This project focuses on analyzing the Superstore retail dataset to identify sale
 
 The objective was to transform raw sales data into meaningful insights that can support better business decisions.
 
-## Dashboard Preview
+## Dashboard Previews
 
-![Superstore Sales Dashboard](Dashboard/superstore_sales_dashboard.png)
+### Google Sheets Dashboard
+
+The Google Sheets dashboard presents top products by revenue, monthly sales trends, and product category performance.
+
+![Google Sheets Sales Dashboard](Dashboard/superstore_sales_dashboard.png)
+
+### Tableau Public Dashboard
+
+The Tableau dashboard provides interactive views of sales and profitability.
 
 ## Business Objectives
 
@@ -21,7 +29,7 @@ The objective was to transform raw sales data into meaningful insights that can 
 ## Tools & Technologies
 
 - **Google BigQuery (SQL):** Data querying, filtering, aggregation, and analysis.
-- **Google Sheets:** Data cleaning, spreadsheet analysis, pivot tables, and formulas.
+- **Google Sheets:** Spreadsheet analysis, summary tables, charts, and dashboard development.
 - **Tableau Public:** Data visualization and interactive dashboard development.
 
 ## Data Preparation
@@ -113,11 +121,11 @@ Because the underlying dataset versions differ, figures from BigQuery/Google She
 
 ## Project Deliverables
 
-- - **SQL Queries:** [View SQL Queries](SQL_Queries/)
+- **SQL Queries:** [View SQL Queries](SQL_Queries/)
 - **SQL Results:** [View Exported CSV Results](SQL_Results/)
 - **SQL Screenshots:** [View BigQuery Query Screenshots](SQL_Screenshots/)
 - **Data Quality Documentation:** [View Data Quality & Preparation](DATA_QUALITY_AND_PREPARATION.md)
-- **Google Sheets Analysis:** [View Spreadsheet](https://docs.google.com/spreadsheets/d/1ohl-Eik97ABSRJasKnJHryPgJSKj2PXQxG_PXI2QfYc/edit?usp=sharing)
+- **Google Sheets Dashboard & Analysis:** [View Spreadsheet and Dashboard](https://docs.google.com/spreadsheets/d/1ohl-Eik97ABSRJasKnJHryPgJSKj2PXQxG_PXI2QfYc/edit?usp=sharing)
 - **Tableau Public Dashboard:** [View Interactive Dashboard](https://public.tableau.com/views/SuperstoreExecutiveSalesProfitAnalysis_17935485770990/Dashboard1?:language=en-US&:display_count=n&:origin=viz_share_link)
 - **Dashboard Preview:** [View Dashboard Screenshot](Dashboard/superstore_sales_dashboard.png)
   
