@@ -109,7 +109,7 @@ Because the dataset scopes differ, figures from the two analyses should not be d
 
 ## Project Deliverables
 
-- **SQL Queries:** [View SQL Queries](SQL_Queries/)
+- - **SQL Queries:** [View SQL Queries](SQL_Queries/)
 - **SQL Results:** [View Exported CSV Results](SQL_Results/)
 - **SQL Screenshots:** [View BigQuery Query Screenshots](SQL_Screenshots/)
 - **Google Sheets Analysis:** [View Spreadsheet](https://docs.google.com/spreadsheets/d/1ohl-Eik97ABSRJasKnJHryPgJSKj2PXQxG_PXI2QfYc/edit?usp=sharing)
