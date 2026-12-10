@@ -98,14 +98,14 @@ Based on the findings, the following recommendations were identified:
 - Monitor returned orders and recurring return patterns.
 - Track sales and profit KPIs regularly to support business decisions.
 
-## Dataset Scope & Notes
+### Dataset Scope & Notes
 
-The Google Sheets workbook and Tableau dashboard use different dataset scopes.
+This project uses different dataset versions across its analysis tools:
 
-- **Google Sheets:** Analysis based on a 9,800-order version of the dataset, with total sales of $2,261,536.78.
-- **Tableau:** Dashboard based on the full Superstore dataset, with total sales of $2,297,201 and total profit of $286,397.
+- **Google BigQuery and Google Sheets:** Analysis based on a 9,800-record dataset with total sales of $2,261,536.78.
+- **Tableau Public:** Dashboard built using a fuller version of the Superstore dataset, reporting total sales of $2,297,201 and total profit of $286,397.
 
-Because the dataset scopes differ, figures from the two analyses should not be directly compared.
+Because the underlying dataset versions differ, figures from BigQuery/Google Sheets and Tableau should be interpreted separately and are not directly comparable.
 
 ## Project Deliverables
 
