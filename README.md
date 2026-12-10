@@ -1,104 +1,129 @@
-# Superstore Sales Analytics
+# Retail Sales Analysis | BigQuery, Google Sheets & Tableau
 
-## 📊 Overview
-This project analyzes the Superstore dataset to extract business insights using advanced spreadsheet techniques and SQL. The focus is on identifying sales trends, profitability patterns, and customer behavior insights through hands-on data manipulation and query development.
+## Project Overview
 
-**🔗 Live Tableau Dashboard:** [View Interactive Dashboard](https://public.tableau.com/app/profile/adil.loan/viz/SuperstoreExecutiveSalesProfitAnalysis_17935485770990/Dashboard1?publish=yes)
+This project focuses on analyzing the Superstore retail dataset to identify sales trends, evaluate profitability, understand regional performance, and uncover business opportunities through data analysis.
 
-**🔗 Google Sheets Version:** [View Basic Analysis](https://docs.google.com/spreadsheets/d/1ohl-Eik97ABSRJasKnJHryPgJSKj2PXQxG_PXI2QfYc/edit?usp=sharing)
+The objective was to transform raw sales data into meaningful insights that can support better business decisions.
 
-## 🎯 Objectives
-- Analyze sales performance across regions and product categories
-- Identify profitable and unprofitable business segments
-- Understand customer purchasing patterns
-- Provide data-driven recommendations
+## Business Objectives
 
-## 📁 Dataset
-- **Source**: Kaggle - Superstore Dataset
-- **Description**: Retail sales data containing order information, customer details, and financial metrics
+- Analyze overall sales and profit performance.
+- Identify high-performing and loss-making product sub-categories.
+- Compare sales performance across different regions and states.
+- Examine the relationship between discount levels and profitability.
+- Identify opportunities to improve business performance through data-driven recommendations.
 
-## 🔧 Tools Used
-- **Data Source**: Kaggle Superstore Dataset
-- **Analysis Tools**: 
-  - Google BigQuery (SQL), Google Sheets, and Tableau Public
-- **Techniques Implemented**:
-  - Advanced pivot tables for multi-dimensional analysis
-  - Custom formulas and functions for data transformation
-  - SQL queries for data extraction and manipulation
-  - Data validation rules for data integrity
-  - Conditional formatting for anomaly detection
-  - Interactive dashboards and chart creation
-- **Data Cleaning**: Systematic approach to handling missing values, removing duplicates, and data type standardization
+## Tools & Technologies
 
-## 📂 Project Evidence & Documentation
-This repository includes detailed documentation of the analytical process:
+- **Google BigQuery (SQL):** Data querying, filtering, aggregation, and analysis.
+- **Google Sheets:** Data cleaning, spreadsheet analysis, pivot tables, and formulas.
+- **Tableau Public:** Data visualization and interactive dashboard development.
 
-- **`queries/`**: Contains CSV files with SQL queries used for data extraction and manipulation. These files demonstrate the step-by-step approach to data querying.
-- **`documentation/`**: Includes screenshots of:
-  - Spreadsheet development process
-  - Complex formula implementation
-  - Pivot table configurations
-  - Dashboard creation steps
-  - SQL query development and execution
+## Data Preparation
 
-These materials provide transparency into the analytical methodology and demonstrate practical skills in data manipulation using both spreadsheet tools and SQL.
+The project involved preparing and analyzing the Superstore dataset using spreadsheet and SQL techniques.
 
-## 📈 Analysis Performed
-1. **Data Cleaning & Preparation**
-   - Developed spreadsheet-based cleaning protocols
-   - Implemented automated validation checks
-   - Created reusable templates for data transformation
-   - Executed SQL queries for data extraction and preprocessing
+Key preparation activities included:
 
-2. **Exploratory Data Analysis**
-   - Sales trend analysis over time
-   - Regional performance benchmarking
-   - Product category profitability assessment
-   - Customer segmentation analysis
+- Checking and handling missing values.
+- Identifying and removing duplicate records where appropriate.
+- Reviewing and standardizing data types.
+- Validating data for consistency.
+- Organizing data for further analysis.
 
-3. **Business Intelligence**
-   - Key performance indicator tracking
-   - Profit margin analysis by segment
-   - Risk assessment for unprofitable operations
-   - Strategic recommendations development
+## Analysis Performed
 
-## 🚫 Limitations
-**Dataset Scope & Version Alignment**: The Google Sheets workbook reflects the 9,800-order version ($2,261,536.78 total sales), while the Tableau Public dashboard reflects the full Superstore dataset ($2,297,201 total sales; $286,397 total profit). Any metrics not present in a given view (such as profit in the Sheets workbook or return/discount breakdowns not shown on the main dashboard) are scoped accordingly.
+The analysis covered the following areas:
 
-## 📝 Key Findings
-Based on the analysis of the Superstore dataset, the following critical insights were identified:
+1. **Sales Performance:** Examined overall sales trends and regional sales distribution.
+2. **Profitability Analysis:** Identified profitable and loss-making product sub-categories.
+3. **Regional Analysis:** Compared sales and profit performance across states and regions.
+4. **Discount Analysis:** Investigated how higher discount levels relate to profitability.
+5. **Business Performance:** Identified areas requiring attention and opportunities for improvement.
 
-1. **Sub-Category Profitability & Loss Concentration**: In the Tableau dashboard ($2,297,201 total sales; $286,397 total profit), Tables ($206,966 sales), Bookcases ($114,880 sales), and Supplies ($46,674 sales) appear as loss-making sub-categories (shown in orange), alongside losing states on the map such as Ohio (-$16,971), Pennsylvania (-$15,560), Colorado (-$6,528), and Tennessee (-$5,342). Losses span multiple sub-categories and states rather than a single segment accounting for all company losses.
-2. **Discount Sensitivity**: Orders with higher discount tiers show noticeably weaker profitability, warranting a review of discount thresholds before approving steep price reductions."
-3. **Regional & State Discrepancies**: In the Google Sheets view (Data_Region_Sales), West ($710,219.68) and East ($669,518.73) lead sales ahead of Central ($492,646.91) and South ($389,151.46). In the Tableau map, states like Michigan ($24,463 profit) and Minnesota ($10,823 profit) generate strong returns, whereas states such as Ohio (-$16,971) and Pennsylvania (-$15,560) weigh down regional profitability.
-4. **4. Order & Return Monitoring**: Track high-return orders and repeat returners alongside discount and shipping patterns to identify operational or fulfillment root causes rather than assuming fraud without direct evidence.
-## 🔒 Ethics
-- Data anonymized for privacy protection
-- Analysis focused on aggregate trends only
-- No sensitive personal information exposed
-- All work documented with process transparency
+## Key Findings
 
-## 📚 Skills Demonstrated
-- Advanced spreadsheet development and customization
-- SQL query writing and database interaction
-- Data cleaning and preparation methodologies
-- Business intelligence and analytics
-- Data visualization and dashboard creation
-- Process documentation and transparency
-- Problem-solving with multiple toolsets
+### 1. Loss-Making Product Sub-Categories
 
-## 🤝 Contributing
-Feel free to fork and improve this analysis. Please maintain the documentation standards for process transparency.
+The Tableau analysis identified three loss-making sub-categories:
 
-## 📬 Contact
-Contact via GitHub for questions or collaboration.
+- Tables: $206,966 in sales
+- Bookcases: $114,880 in sales
+- Supplies: $46,674 in sales
 
-LinkedIn: www.linkedin.com/in/adil-loan
+These categories require further investigation to understand their cost structures, pricing, and discounting practices.
 
-Email: adilloan123@gmail.com
+### 2. Regional Profitability
 
-Location: Varanasi, India
+Some states generated substantial losses despite contributing to sales.
 
+Examples include:
+
+- Ohio: -$16,971 profit
+- Pennsylvania: -$15,560 profit
+- Colorado: -$6,528 profit
+- Tennessee: -$5,342 profit
+
+This highlights the importance of evaluating profitability alongside sales volume.
+
+### 3. Regional Sales Performance
+
+The Google Sheets analysis showed the following regional sales distribution:
+
+| Region | Sales |
+|---|---:|
+| West | $710,219.68 |
+| East | $669,518.73 |
+| Central | $492,646.91 |
+| South | $389,151.46 |
+
+The West region recorded the highest sales in this analysis.
+
+### 4. Discount and Profitability
+
+The analysis indicated that higher discount levels were associated with weaker profitability. Reviewing discount policies and setting appropriate discount thresholds could help improve profit margins.
+
+### 5. Order and Return Monitoring
+
+Monitoring returned orders, repeat returns, and related sales patterns can help identify areas that require further investigation and improve operational decision-making.
+
+## Business Recommendations
+
+Based on the findings, the following recommendations were identified:
+
+- Review pricing and cost structures for loss-making product sub-categories.
+- Investigate states with consistently negative profitability.
+- Evaluate discount policies to reduce unnecessary profit erosion.
+- Monitor returned orders and recurring return patterns.
+- Track sales and profit KPIs regularly to support business decisions.
+
+## Dataset Scope & Notes
+
+The Google Sheets workbook and Tableau dashboard use different dataset scopes.
+
+- **Google Sheets:** Analysis based on a 9,800-order version of the dataset, with total sales of $2,261,536.78.
+- **Tableau:** Dashboard based on the full Superstore dataset, with total sales of $2,297,201 and total profit of $286,397.
+
+Because the dataset scopes differ, figures from the two analyses should not be directly compared.
+
+## Project Deliverables
+
+- **Google Sheets Analysis:** [View Spreadsheet](https://docs.google.com/spreadsheets/d/1ohl-Eik97ABSRJasKnJHryPgJSKj2PXQxG_PXI2QfYc/edit?usp=sharing)
+- **Tableau Public Dashboard:** [View Interactive Dashboard](https://public.tableau.com/views/SuperstoreExecutiveSalesProfitAnalysis_17935485770990/Dashboard1?:language=en-US&:display_count=n&:origin=viz_share_link)
+- **SQL Queries:** See the `SQL` folder in this repository.
+- **Project Documentation:** See the `Documentation` folder in this repository.
+
+## Conclusion
+
+This project demonstrates how SQL, spreadsheet analysis, and data visualization can be combined to investigate retail sales performance and profitability.
+
+The analysis helped identify loss-making product categories, regional profitability challenges, and potential opportunities to improve discounting and operational strategies.
+
+Through this project, I strengthened my practical skills in data cleaning, SQL querying, exploratory analysis, business insight generation, and dashboard development.
 
 ---
-*Note: This project demonstrates practical analytics skills using accessible tools and SQL. All process documentation is included for transparency and educational purposes. For educational/portfolio purposes only.*
+
+**Project Status:** Completed
+
+**Author:** Adil Loan
