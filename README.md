@@ -109,11 +109,12 @@ Because the dataset scopes differ, figures from the two analyses should not be d
 
 ## Project Deliverables
 
+- **SQL Queries:** [View SQL Queries](SQL_Queries/)
+- **SQL Results:** [View Exported CSV Results](SQL_Results/)
+- **SQL Screenshots:** [View BigQuery Query Screenshots](SQL_Screenshots/)
 - **Google Sheets Analysis:** [View Spreadsheet](https://docs.google.com/spreadsheets/d/1ohl-Eik97ABSRJasKnJHryPgJSKj2PXQxG_PXI2QfYc/edit?usp=sharing)
 - **Tableau Public Dashboard:** [View Interactive Dashboard](https://public.tableau.com/views/SuperstoreExecutiveSalesProfitAnalysis_17935485770990/Dashboard1?:language=en-US&:display_count=n&:origin=viz_share_link)
-- - **SQL Analysis Results:** See the `SQL_Results` folder for four exported CSV files covering regional sales, top products, monthly trends, shipping modes, and category performance.
-- **Project Documentation:** See the `Documentation` folder in this repository.
-
+  
 ## Conclusion
 
 This project demonstrates how SQL, spreadsheet analysis, and data visualization can be combined to investigate retail sales performance and profitability.
