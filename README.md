@@ -10,13 +10,13 @@ The objective was to transform raw sales data into meaningful insights that can 
 
 ### Google Sheets Dashboard
 
-The Google Sheets dashboard presents top products by revenue, monthly sales trends, and product category performance.
-
-![Google Sheets Sales Dashboard](Dashboard/superstore_sales_dashboard.png)
+The Google Sheets dashboard presents top products by revenue, monthly sales trends, and product category performance. [View the Google Sheets dashboard](https://docs.google.com/spreadsheets/d/1ohl-Eik97ABSRJasKnJHryPgJSKj2PXQxG_PXI2QfYc/edit?usp=sharing).
 
 ### Tableau Public Dashboard
 
 The Tableau dashboard provides interactive views of sales and profitability.
+
+![Tableau Public Dashboard](Dashboard/superstore_sales_dashboard.png)
 
 ## Business Objectives
 
