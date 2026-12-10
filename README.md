@@ -34,15 +34,17 @@ The Tableau dashboard provides interactive views of sales and profitability.
 
 ## Data Preparation
 
-The project involved preparing and analyzing the Superstore dataset using spreadsheet and SQL techniques.
+The dataset was examined using SQL in Google BigQuery to assess its quality and suitability for analysis.
 
-Key preparation activities included:
+Key validation checks included:
 
-- Checking and handling missing values.
-- Identifying and removing duplicate records where appropriate.
-- Reviewing and standardizing data types.
-- Validating data for consistency.
-- Organizing data for further analysis.
+- Checking for missing values; 11 missing Postal Code values were retained as NULL.
+- Checking for duplicate complete records; none were found.
+- Reviewing date consistency and validating sales values.
+- Checking category, region, and segment values for consistency.
+- Confirming the uniqueness of all 9,800 Row_ID values.
+
+These checks describe the current BigQuery table; they do not imply that missing values were filled or duplicate records were removed.
 
 ## Analysis Performed
 
@@ -124,11 +126,12 @@ Because the underlying dataset versions differ, figures from BigQuery/Google She
 - **SQL Queries:** [View SQL Queries](SQL_Queries/)
 - **SQL Results:** [View Exported CSV Results](SQL_Results/)
 - **SQL Screenshots:** [View BigQuery Query Screenshots](SQL_Screenshots/)
-- **Data Quality Documentation:** [View Data Quality & Preparation](DATA_QUALITY_AND_PREPARATION.md)
+- **Data Quality Documentation:** [View Data Quality & Preparation](DATA_QUALITY_AND_PREPARATION)
 - **Google Sheets Dashboard & Analysis:** [View Spreadsheet and Dashboard](https://docs.google.com/spreadsheets/d/1ohl-Eik97ABSRJasKnJHryPgJSKj2PXQxG_PXI2QfYc/edit?usp=sharing)
 - **Tableau Public Dashboard:** [View Interactive Dashboard](https://public.tableau.com/views/SuperstoreExecutiveSalesProfitAnalysis_17935485770990/Dashboard1?:language=en-US&:display_count=n&:origin=viz_share_link)
+- **Kaggle Notebook:** [View Superstore Sales Analysis on Kaggle](https://www.kaggle.com/code/adilloan/superstore-sales-analysis-sql-business-insight)
 - **Dashboard Preview:** [View Dashboard Screenshot](Dashboard/superstore_sales_dashboard.png)
-  
+
 ## Conclusion
 
 This project demonstrates how SQL, spreadsheet analysis, and data visualization can be combined to investigate retail sales performance and profitability.
