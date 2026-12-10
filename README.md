@@ -111,7 +111,7 @@ Because the dataset scopes differ, figures from the two analyses should not be d
 
 - **Google Sheets Analysis:** [View Spreadsheet](https://docs.google.com/spreadsheets/d/1ohl-Eik97ABSRJasKnJHryPgJSKj2PXQxG_PXI2QfYc/edit?usp=sharing)
 - **Tableau Public Dashboard:** [View Interactive Dashboard](https://public.tableau.com/views/SuperstoreExecutiveSalesProfitAnalysis_17935485770990/Dashboard1?:language=en-US&:display_count=n&:origin=viz_share_link)
-- **SQL Queries:** See the `SQL` folder in this repository.
+- - **SQL Analysis Results:** See the `SQL_Results` folder for four exported CSV files covering regional sales, top products, monthly trends, shipping modes, and category performance.
 - **Project Documentation:** See the `Documentation` folder in this repository.
 
 ## Conclusion
