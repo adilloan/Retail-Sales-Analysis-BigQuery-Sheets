@@ -1,0 +1,102 @@
+# Data Quality and Preparation – Superstore Sales Analysis
+
+## 1. Dataset Overview
+
+- **Dataset:** Superstore Sales
+- **Source:** [Kaggle – Superstore Sales](https://www.kaggle.com/code/hbsaakashyadav/superstore-sales)
+- **Downloaded filename:** `superstore_final_dataset.csv`
+- **Database:** Google BigQuery
+- **Table:** `retail_sales_dataset.sales_data`
+- **Total records:** 9,800
+- **Total columns:** 18
+- **Order date range:** January 3, 2015 – December 30, 2018
+
+## 2. Data Quality Checks
+
+The dataset was assessed in BigQuery using SQL queries to examine missing values, duplicate records, date consistency, numerical values, and categorical fields.
+
+### Record Integrity
+
+| Check | Result |
+|---|---:|
+| Total records | 9,800 |
+| Unique Row IDs | 9,800 |
+| Duplicate complete records | 0 |
+| Missing Order IDs | 0 |
+| Missing Order Dates | 0 |
+| Missing Product IDs | 0 |
+| Missing Sales values | 0 |
+
+### Missing Values
+
+The assessment found 11 missing Postal Code values, representing approximately 0.11% of the dataset.
+
+All 11 records belong to Burlington, Vermont, in the East region.
+
+These records represent $8,929.37 in sales, approximately 0.39% of total sales.
+
+The records were retained, and the missing postal codes were left as NULL rather than replaced with assumed values.
+
+### Date Consistency
+
+| Check | Records |
+|---|---:|
+| Shipping date before order date | 0 |
+| Same-day shipping | 514 |
+| Shipping after order date | 9,286 |
+
+No invalid shipping-date sequences were identified.
+
+### Sales Validation
+
+| Check | Result |
+|---|---:|
+| Minimum sales | 0.444 |
+| Maximum sales | 22,638.48 |
+| Negative sales records | 0 |
+| Zero sales records | 0 |
+| Total sales | $2,261,536.78 |
+
+## 3. Categorical Validation
+
+The following expected category values were identified:
+
+**Product Categories**
+- Furniture
+- Office Supplies
+- Technology
+
+**Regions**
+- Central
+- East
+- South
+- West
+
+**Customer Segments**
+- Consumer
+- Corporate
+- Home Office
+
+No unexpected values were identified in these three categorical fields.
+
+## 4. Data Preparation Notes
+
+- The BigQuery table was inspected using SQL.
+- Record counts and unique identifiers were checked.
+- Duplicate complete records were checked.
+- Missing values and blank text fields were examined.
+- Date consistency and sales values were validated.
+- Categorical values were reviewed for consistency.
+- The 11 records with missing postal codes were retained.
+
+**Note:** These checks describe the current BigQuery table. The exact preprocessing operations performed on the original downloaded CSV before import have not yet been independently verified.
+
+## 5. Limitations
+
+- Postal Code is missing in 11 records.
+- The BigQuery table contains 18 columns and does not include Quantity, Discount, or Profit.
+- Profitability and discount-impact analysis cannot be independently reproduced using this table alone.
+
+## 6. Conclusion
+
+The BigQuery dataset contains 9,800 records with no duplicate complete records and no missing values in the checked business-critical fields. The 11 missing postal codes were retained because they do not prevent the regional and sales analyses performed in this project.
