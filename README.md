@@ -119,7 +119,7 @@ Because the underlying dataset versions differ, figures from BigQuery/Google She
 - **Data Quality Documentation:** [View Data Quality & Preparation](DATA_QUALITY_AND_PREPARATION.md)
 - **Google Sheets Analysis:** [View Spreadsheet](https://docs.google.com/spreadsheets/d/1ohl-Eik97ABSRJasKnJHryPgJSKj2PXQxG_PXI2QfYc/edit?usp=sharing)
 - **Tableau Public Dashboard:** [View Interactive Dashboard](https://public.tableau.com/views/SuperstoreExecutiveSalesProfitAnalysis_17935485770990/Dashboard1?:language=en-US&:display_count=n&:origin=viz_share_link)
-- - **Dashboard Preview:** [View Dashboard Screenshot](Dashboard/superstore_sales_dashboard.png)
+- **Dashboard Preview:** [View Dashboard Screenshot](Dashboard/superstore_sales_dashboard.png)
   
 ## Conclusion
 
